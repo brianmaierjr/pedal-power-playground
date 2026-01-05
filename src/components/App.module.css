@@ -1,6 +1,5 @@
 .container {
-  font-family: Arial, sans-serif;
-  max-width: 800px;
+  width: min(calc(100% - 40px), 1200px);
   margin: 0 auto;
   padding: 20px;
 }
@@ -12,6 +11,25 @@
   margin-bottom: 20px;
   border-bottom: 1px solid #ccc;
   padding-bottom: 10px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.supplyContainer {
+  background-color: var(--background-light);
+  padding: 1em;
+  border-radius: 0.5em;
+  position: relative;
+}
+
+.saveButton {
+  position: absolute;
+  top: 1em;
+  right: 1em;
 }
 
 .button {
